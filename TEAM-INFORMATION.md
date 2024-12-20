@@ -1,6 +1,6 @@
 |SL.NO|NAME|USN|ROLL.NO|
-|-----|----|-----|------
-|01.|Afsah |01fe24bbt020|2020|
-|02.|Juber Chaus|01fe24bbt025|2025
-|03.|Ananya Gopaldinni|01fe24bbt045|2045|
-|04.|Akash Lamani|01fe24bbt045|2045|
+|-----|----|-----|------|
+|01.|Afsah.Khaleel ahamad.Soudagar|01fe24bbt053|2054|
+|02.|Bhanupriya.Veeranna.Tenginkai|01fe24bbt055|2052|
+|03.|Mahima.Saiman.Nazreth|01fe24bbt051|2050|
+|04.|Varuni.S.Lokare|01fe24bbt057|2053|
