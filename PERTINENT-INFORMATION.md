@@ -1,1 +1,0 @@
-Ball color sorting machine
