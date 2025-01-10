@@ -1,4 +1,3 @@
-  |   |   |   |   |  
   | Questions | Answers | Objective | Function | Constraint
 1 | Do you want machine to be enviornmental freindly? | yes | yes |   |  
 2 | what is the budget of the machine? | 6000 Rs |   |   | yes
