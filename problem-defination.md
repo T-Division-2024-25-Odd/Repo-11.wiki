@@ -1,4 +1,5 @@
   | Questions | Answers | Objective | Function | Constraint
+-- | -- | -- | -- | -- | --
 1 | Do you want machine to be enviornmental freindly? | yes | yes |   |  
 2 | what is the budget of the machine? | 6000 Rs |   |   | yes
 3 | should the machine be automatic or semi-automatic? | semi-automatic |   | yes |  
@@ -19,4 +20,3 @@
 18 | what is material of the object | plastic | yes |   |  
 19 | what is the desired sorting speed of material | 4 seconds |   |   | yes
 20 |   |   |   |   |  
-
