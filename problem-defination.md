@@ -19,4 +19,4 @@
 17 | what is the maximum quantity of material to be sorted at a time? | 1 |   | yes |  
 18 | what is material of the object | plastic | yes |   |  
 19 | what is the desired sorting speed of material | 4 seconds |   |   | yes
-20 |   |   |   |   |  
+ 
