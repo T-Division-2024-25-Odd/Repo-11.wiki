@@ -1,4 +1,4 @@
-   | Questions | Answers | Objective | Function | Constraint
+ | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Do you want machine to be enviornmental freindly? | yes | yes |   |  
 2 | what is the budget of the machine? | 6000 Rs |   |   | yes
@@ -19,4 +19,3 @@
 17 | what is the maximum quantity of material to be sorted at a time? | 1 |   | yes |  
 18 | what is material of the object | plastic | yes |   |  
 19 | what is the desired sorting speed of material | 4 seconds |   |   | yes
-20 |   |   |   |   |  
