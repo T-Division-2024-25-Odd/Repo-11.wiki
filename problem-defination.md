@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Do you want machine to be enviornmental freindly? | yes | yes |   |  
@@ -24,6 +21,3 @@
 19 | what is the desired sorting speed of material | 4 seconds |   |   | yes
 20 |   |   |   |   |  
 
-<!--EndFragment-->
-</body>
-</html>
