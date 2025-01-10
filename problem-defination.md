@@ -1,7 +1,3 @@
-
-
-
-
 | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | Do you want machine to be enviornmental freindly? | yes | yes |   |  
