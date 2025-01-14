@@ -21,6 +21,6 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
   |   | DC motor | stepper motor | servo motor |   |  
 
 CONCEPT DESIGN
---
+
 
 
