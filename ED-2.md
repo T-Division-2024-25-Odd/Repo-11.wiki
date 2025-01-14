@@ -8,4 +8,15 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective | 
 
 
    Activity - 3 : Morphological Chart   
- 
+Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
+-- | -- | -- | -- | -- | -- | --
+1 | sensor |   |   |   |   |  
+  |   | Infrared sensor | proximity sensor | ultrasonic sensor | photoelectric sensor | TCS3200 sensor
+2 | Mechanism |   |   |   |   |  
+  |   | conveyer belt | single slider | gear | crank rocker |  
+3 | storage |   |   |   |   |  
+  |   | Net | Basket | Container | Acrylic box |  
+  |   |   |   |   |   |  
+4 | motor |   |   |   |   |  
+  |   | DC motor | stepper motor | servo motor |   |  
+
