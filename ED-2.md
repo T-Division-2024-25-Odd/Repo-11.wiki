@@ -7,7 +7,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective | 
 4 |   | output and collecting |   |   |   |   |  
 
 
-   Activity - 3 : Morphological Chart   
+   Morphological Chart   
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
 -- | -- | -- | -- | -- | -- | --
 1 | sensor |   |   |   |   |  
