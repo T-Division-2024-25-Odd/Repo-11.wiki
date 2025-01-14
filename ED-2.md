@@ -1,3 +1,4 @@
+ED 2.1
 Activity 1
 serial no. | Functions from User Perspective | Functions from Designer perspective
 -- | -- | --
@@ -7,7 +8,8 @@ serial no. | Functions from User Perspective | Functions from Designer perspecti
 4 |   | output and collecting
 
 
-   Morphological Chart   
+ED 2.2   
+Morphological Chart   
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
 -- | -- | -- | -- | -- | -- | --
 1 | sensor |   |   |   |   |  
@@ -20,6 +22,7 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
 4 | motor |   |   |   |   |  
   |   | DC motor | stepper motor | servo motor |   |  
 
+ED 2.3
 CONCEPT DESIGN
 Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 -- | -- | -- | -- | -- | --
