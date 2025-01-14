@@ -1,4 +1,4 @@
-Activity 1 |   |   |   |   |   |  
+Activity 1   
 -- | -- | -- | -- | -- | -- | --
 TEAM5 | Functions from User Perspective | Functions from Designer perspective |   |   |   |   |  
 1 | collecting  of balls | ball input |   |   |   |   |  
