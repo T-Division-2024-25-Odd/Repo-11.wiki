@@ -34,5 +34,11 @@ Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 3 | storage | acrylic box | container | basket | container
 4 | motor | DC motor | DC motor | stepper motor | DC motor
 
+ED 2.4
+--
+Activity 2 - Function Tree (Paste Image Below)
+![Screenshot 2024-12-04 004759](https://github.com/user-attachments/assets/5950c1ad-5be7-4b5e-a09f-4b64e2c6a7a7)
+
+
 
 
