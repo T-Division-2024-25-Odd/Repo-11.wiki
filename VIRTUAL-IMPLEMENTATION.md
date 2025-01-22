@@ -22,7 +22,7 @@ MECHANISM 1
 
 6.Assembly of Conveyor belt
 -
-![image](https://github.com/user-attachments/assets/659cea7e-fbaf-4ae3-b79e-1019aaf26ecb)
+![WhatsApp Image 2025-01-22 at 12 43 30_304597e5](https://github.com/user-attachments/assets/e67e3e18-0f83-40b1-953d-6ec679200dc0)
 
 MECHANISM 2
 --
