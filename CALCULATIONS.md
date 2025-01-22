@@ -9,3 +9,7 @@ MOTOR SIZING AND ADAPTER SELECTION
 EMBODIED ENERGY
 --
 ![WhatsApp Image 2025-01-22 at 14 45 21_485155b9](https://github.com/user-attachments/assets/0daf4f15-a597-4603-bcd6-69fd99d6da07)
+![WhatsApp Image 2025-01-22 at 14 45 20_0bad17c0](https://github.com/user-attachments/assets/ad5ec2ab-6024-400f-a979-a71a92edbf8b)
+![WhatsApp Image 2025-01-22 at 15 30 42_173f6e25](https://github.com/user-attachments/assets/4708a293-fe1f-4d96-b44d-05c5e07df9f4)
+![WhatsApp Image 2025-01-22 at 15 26 47_bd94459e](https://github.com/user-attachments/assets/68e0f631-2d79-4f59-bb93-c74382b0437d)
+
